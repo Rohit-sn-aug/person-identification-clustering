@@ -1,0 +1,11 @@
+opencv-contrib-python==4.13.0.92
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Added for the FaceNet embedder (replaces OpenFace nn4.small2.v1.t7)
+torch>=2.2
+torchvision>=0.17
+facenet-pytorch>=2.5.3
+# Added for the Streamlit UI
+streamlit>=1.30
